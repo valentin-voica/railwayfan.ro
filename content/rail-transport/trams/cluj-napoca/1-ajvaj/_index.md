@@ -1,12 +1,12 @@
 ---
 title: "The “Ajvaj” Steam Tram in Cluj-Napoca"
-description: "Ajvaj steam tram in Cluj-Napoca, 1895–1903."
+description: "Ajvaj steam tram in Cluj-Napoca, 1893–1902."
 weight: 1
 ---
 
 **“Ajvaj”** was the popular local name for Cluj-Napoca’s late-19th-century **steam tram**. It was not necessarily the official name of one individual tram car; rather, it was the colloquial name Cluj residents used for the city’s first urban tram service.
 
-![Ajvaj steam tram in Cluj-Napoca](images/ajvaj-1.jpg)
+![Ajvaj steam tram in Cluj-Napoca](images/ajvaj-1.jpg)  
 (source: Facebook)
 
 ## The name “Ajvaj”
@@ -20,20 +20,24 @@ In practical terms, “the tram named Ajvaj” is best understood as **the Ajvaj
 | Detail | Information |
 |---|---|
 | First service | 28 August 1893, as a steam tram. |
-| Route | Linked the railway station with the city centre; a branch to Piața Mărăști opened the following year. |
+| Initial route | Linked Piața Gării (the railway station) with the city centre, over 3.3 km. |
+| 1894 extension | A branch from the city centre to Piața Mărăști opened the following year. |
 | Track extent | More than 8 km, running west to Central Park and east to behind St. Peter’s Church. |
-| End of service | 1902. Some sources give August 1902, while others cite 15 May 1902 as the start of electric service. |
+| Frequency and speed | Ran every half hour, with a maximum speed of 25 km/h. |
+| Fleet | Three steam locomotives, six passenger carriages, and five freight platforms. |
+| Freight role | In addition to passengers, the roughly 9 km of single track was used for goods transport. |
+| End of service | 1902. Detailed local histories date the final operation to August 1902. |
 | Modern tram service | Electric trams returned to Cluj in 1987. |
 
 ## Why it ended
 
-The steam trams were reportedly unpopular because of their noise, smoke, danger to horses, and accidents. The city therefore discontinued the service in 1902.
+The steam trams were reportedly unpopular because of their noise, smoke, danger to horses, and accidents. The service was discontinued in 1902 after poor financial results.
 
-One account states that the final use of the tracks was to move the statue of King Matthias to Cluj. The vehicles were then transferred to **Debrecen, Hungary**, where they reportedly remained in use for about five more years.
+One account states that the final use of the tracks was to move the statue of King Matthias to Cluj, in August 1902. The vehicles were then transferred to **Debrecen, Hungary**, where they reportedly remained in use for about five more years.
 
-## Dates: 1895–1903
+## Later tram service
 
-The dates **1895–1903** may reflect a particular phase, expansion, or a source’s dating convention. However, the strongest and most frequently repeated online chronology is that the steam tram operated from **1893 until 1902**.
+Cluj did not regain tram service until 1987, when an electric tram network opened. An earlier plan to introduce electric trams before the First World War had been abandoned.
 
 ## Further research
 
