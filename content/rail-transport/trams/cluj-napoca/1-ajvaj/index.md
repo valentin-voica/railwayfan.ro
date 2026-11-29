@@ -16,15 +16,11 @@ Locals called the steam tram **“ájváj”** (often written *Ajvaj*), probably
 
 In practical terms, “the tram named Ajvaj” is best understood as **the Ajvaj steam-tram service**—the popular name for Cluj’s first urban tram. Its official Hungarian name was *A kolozsvári közúti vasút* (“the Kolozsvár road railway”).
 
-## Construction and first run
-
-Construction began in **May 1892** and was carried out by the construction firm of **Horovitz Sámuel**. The first run took place on **21 August 1893**, on the route **railway station – city centre (Belváros) – Mănăștur brewery**, a distance of **3.3 km**.
-
 ## Service history
 
 ## Construction and first run
 
-Construction began in **May 1892** and was carried out by the construction firm of **Horovitz Sámuel**. The line was built to **standard gauge** and served the city then known in Hungarian as **Kolozsvár** (today Cluj-Napoca). The first run took place on **21 August 1893**, on the route **railway station – city centre (Belváros) – Mănăștur brewery**, a distance of **3.3 km**.
+Construction began in **May 1892** and was carried out by the construction firm of **Horovitz Sámuel**. The line was built to **standard gauge** (1,435 mm) and served the city then known in Hungarian as **Kolozsvár** (today Cluj-Napoca). The first run took place on **21 August 1893**, on the route **railway station – city centre (Belváros) – Mănăștur brewery**, a distance of **3.3 km**.
 
 | Detail | Information |
 |---|---|
