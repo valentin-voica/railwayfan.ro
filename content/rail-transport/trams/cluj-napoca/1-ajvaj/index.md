@@ -47,10 +47,10 @@ Construction began in **May 1892** and was carried out by the construction firm 
 
 On the 1897 map, the line reaches its greatest extent:
 
-- **West (left):** it runs as far as the Mănăștur Customs House (*Vama Mănăștur*) and the former Ursus brewery.
-- **East (right):** it runs as far as Piața Mărăști.
+- **West:** it runs as far as the Mănăștur Customs House (*Vama Mănăștur*) and the former Ursus brewery.
+- **East:** it runs as far as Piața Mărăști.
 - **Centre:** it passes behind St. Michael's Church. A branch also runs in front of the Bánffy Palace.
-- **Railway station:** another branch runs to the station, towards the top of the image.
+- **Railway station:** another branch runs north to the station.
 
 ## Steam Tram No. 3
 
