@@ -50,7 +50,7 @@ On the 1897 map, the line reaches its greatest extent:
 - **West:** it runs as far as the Mănăștur Customs House (*Vama Mănăștur*) and the former Ursus brewery.
 - **East:** it runs as far as Piața Mărăști.
 - **Centre:** it passes behind St. Michael's Church. A branch also runs in front of the Bánffy Palace.
-- **Railway station:** another branch runs north to the station.
+- **North:** another branch runs to the railway station.
 
 ## Steam Tram No. 3
 
