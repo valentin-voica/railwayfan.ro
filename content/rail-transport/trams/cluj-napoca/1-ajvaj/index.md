@@ -22,6 +22,10 @@ Construction began in **May 1892** and was carried out by the construction firm 
 
 ## Service history
 
+## Construction and first run
+
+Construction began in **May 1892** and was carried out by the construction firm of **Horovitz Sámuel**. The line was built to **standard gauge** and served the city then known in Hungarian as **Kolozsvár** (today Cluj-Napoca). The first run took place on **21 August 1893**, on the route **railway station – city centre (Belváros) – Mănăștur brewery**, a distance of **3.3 km**.
+
 | Detail | Information |
 |---|---|
 | Construction began | May 1892, by the firm of Horovitz Sámuel. |
@@ -35,6 +39,18 @@ Construction began in **May 1892** and was carried out by the construction firm 
 | Freight role | In addition to passengers, the roughly 9 km of single track was used for goods transport. |
 | Last run | 22 August 1902, carrying the pieces of the statue of King Matthias. |
 | Modern tram service | Electric trams returned to Cluj in 1987. |
+
+---
+
+![Map of the Ajvaj steam tram network, 1897](images/harta-1897.jpeg)
+*Map from 1897 showing the maximum extent of the line*
+
+On the 1897 map, the line reaches its greatest extent:
+
+- **West (left):** it runs as far as the Mănăștur Customs House (*Vama Mănăștur*) and the former Ursus brewery.
+- **East (right):** it runs as far as Piața Mărăști.
+- **Centre:** it passes behind St. Michael's Church. A branch also runs in front of the Bánffy Palace.
+- **Railway station:** another branch runs to the station, towards the top of the image.
 
 ## Steam Tram No. 3
 
@@ -59,6 +75,8 @@ The last run was on **22 August 1902**, when the tram transported the pieces of 
 Cluj did not regain tram service until 1987, when an electric tram network opened. An earlier plan to introduce electric trams before the First World War had been abandoned.
 
 ---
+
+Picture Gallery
 
 ![centru](images/2-centru.jpg) 
 *Centru (City Centre)*
